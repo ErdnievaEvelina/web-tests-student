@@ -15,6 +15,7 @@ if (existsSync(envPath)) {
 }
 
 export const baseURL = process.env.BASE_URL ?? 'https://testboard.avito.com';
+export const apiURL = `${baseURL}/api/v1`;
 
 const url = new URL(baseURL);
 if (!['http:', 'https:'].includes(url.protocol)) {

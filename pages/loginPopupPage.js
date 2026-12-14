@@ -7,6 +7,7 @@ export class LoginPopupPage extends BasePage {
     this.emailError = page.locator('[data-marker="email-error"]');
     this.passwordError = page.locator('[data-marker="password-error"]');
     this.registrationLink = page.locator('[data-marker="register-link"]');
+    this.heading = page.locator('[data-marker="login-header"]');
   }
 
   async submit() {
